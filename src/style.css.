@@ -123,3 +123,66 @@ footer {
     padding: 65px 7%;
   }
 }
+
+.auth-card {
+  max-width: 430px;
+  margin: 20px auto;
+  padding: 30px;
+  background: #101827;
+  border: 1px solid #263247;
+  border-radius: 15px;
+}
+
+.auth-card h2 {
+  margin-bottom: 25px;
+}
+
+.auth-card form {
+  display: grid;
+  gap: 15px;
+}
+
+.auth-card input {
+  padding: 14px;
+  background: #080d18;
+  color: white;
+  border: 1px solid #334155;
+  border-radius: 8px;
+}
+
+.auth-card form button {
+  padding: 14px;
+  background: #0284c7;
+  color: white;
+  border: 0;
+  border-radius: 8px;
+}
+
+.switch {
+  margin-top: 15px;
+  background: transparent;
+  color: #38bdf8;
+  border: 0;
+  cursor: pointer;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.video-card {
+  padding: 15px;
+  background: #101827;
+  border-radius: 12px;
+}
+
+.video-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.video-card h3 {
+  margin: 12px 0;
+}
